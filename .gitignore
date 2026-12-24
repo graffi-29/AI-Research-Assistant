@@ -1,0 +1,23 @@
+# Local secrets and environment files
+backend/.env
+.env
+
+# Python environments and caches
+backend/venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local application data and generated indexes
+data/
+backend/data/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Editors and operating-system files
+.vscode/
+.idea/
+*.log
+Thumbs.db

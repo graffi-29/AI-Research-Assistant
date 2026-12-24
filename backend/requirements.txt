@@ -1,0 +1,13 @@
+﻿fastapi
+uvicorn[standard]
+python-multipart
+pymupdf
+pydantic
+sentence-transformers
+faiss-cpu
+numpy
+groq
+google-genai
+python-dotenv
+pytesseract
+pillow
